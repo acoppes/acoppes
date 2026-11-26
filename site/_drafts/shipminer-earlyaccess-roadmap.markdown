@@ -85,9 +85,11 @@ The plan for ships is to search for different gameplay styles, this might overla
 
 ### What after the release?
 
-Based on the general feedback, and from my own analysis when playing the game, the need for sure needs more content, and this is good, I obviously wanted to release with more but at the same time time it means the rest of the game feels solid. Now, what is content in this kind of game? I believe a bit of everything, things that multiply game time. My plan is to consider the core mechanics and build over the most important ones first. For example, in the past each time I added something over the asteroid itself (and over the mining mechanic) it normally felt it expanded the gameplay a lot, but I should take care of all game mechanics which are mine, upgrade, explore, build and combat, so in some way I need to add new content in each of those.
+Based on the general feedback, and from my own analysis when playing the game, the need for sure needs more content, and this is good, I obviously wanted to release with more but at the same time it means the rest of the game feels solid. Now, what is content in this kind of game? I believe a bit of everything, things that multiply game time. My plan is to consider the core mechanics and build over the most important ones first. For example, in the past each time I added something over the asteroid itself (and over the mining mechanic) it normally felt it expanded the gameplay a lot, but I should take care of all game mechanics which are mine, upgrade, explore, build and combat, so in some way I need to add new content in each of those.
 
-My next step is to work on small issues and/or bug fixes while I analyze the feedback and reviews of the Early Access (even though I believe it might be similar to the playtest and demo ones) and while I plan exactly what is my next middle/big step. One thing to consider is, expect changes, if you are joining the early access journey, I plan to change the game when necessary, and I believe that is also "content" for the early access players, to play the game while these changes are being baked.    
+My next step is to work on small issues and/or bug fixes while I analyze the feedback and reviews of the Early Access (even though I believe it might be similar to the playtest and demo ones) and while I plan exactly what is my next middle/big step. One thing to consider is, expect changes, if you are joining the early access journey, I plan to change the game when necessary, and I believe that is also "content" for the early access players, to play the game while these changes are being baked.
+
+As soon as I start defining a more specific plan I will keep communicating to the players. 
 
 ### What about the playtest version?
 
@@ -95,11 +97,11 @@ The plan is to turn down the playtest version, mainly because it is another app 
 
 For all the players that joined the playtest and tested the game and shared their opinions and feedback, thank you so much! ALL the feedback was super useful and helpful and I cannot be more grateful.
 
-### Demo
+### And the Demo version?
 
 Demo did also pretty well, the engagement was different but some players converted to playtesters over time and that was awesome too. The demo was played a lot and even got lots of players since Steam Next Fest and Personal Calendar. I am grateful with demo players too and hope they liked the game and can buy and play the Early Access.
 
-The plan is to also turn down the Demo. There are a couple of reasons for this. One is that demo version is a bit outdated and might play against the main game and I want to focus only on the main app for now. The second reason is that I believe the game will be "cheap" enough to do the faith jump and buy it or just wishlist it and wait for the 1.0 release. I don't discard adding an updated Demo version again in the future if it makes sense, maybe for some festival or close to the main release.
+The plan is to also turn down the Demo. There are a couple of reasons for this. One is that demo version is a bit outdated and might play against the main game and I want to focus only on the main app for now. The second reason is that I believe the game will be "cheap" enough for players to do a leap of faith and buy it, or maybe just wishlist it and wait for the 1.0 release. I don't discard adding an updated Demo version again in the future if it makes sense, maybe for some festival or close to the main release.
 
 ### The Personal Calendar Numbers
 
@@ -109,15 +111,17 @@ Lastly, for those interested, here are some numbers of how the Steam personal ca
   <img src="/assets/shipminer/earlyaccess-release/steam-pc-wishlists-edit.png" width="100%" />
 </div>
 
-Since the personal calendar started, the game got ~5.5k wishlists, which is 1/3 of the total wishlists today. It overperformed the [Steam Next Fest](https://arielcoppes.dev/2026/10/30/steamnextfest-and-plan-for-earlyaccess.html) numbers by far. I don't know if the personal calendar is better than the popular upcoming or not but it feels it gives more opportunity to small games.
+Since the personal calendar started the game got ~5.5k wishlists (UPDATE: 5882 right now xD), which is 1/3 of the total wishlists today. It overperformed the [Steam Next Fest](https://arielcoppes.dev/2026/10/30/steamnextfest-and-plan-for-earlyaccess.html) numbers by far. I don't know if the personal calendar is better than the popular upcoming or not, which was a discussion between gamedevs some time ago when it started, but in my case I am really happy with its performance.
 
-In that graph, the first section is the personal calendar but in the view more section, so the game is not visible in the steam home page, you have to click explore more. The second section is the game is on home page but in the next weeks, and the last section is when the game started to show in the home page for the current/release week. Here is how it looks in the main calendar page.
+In that graph, the first section is the personal calendar but in the explore more section, so the game is not visible in the steam home page (it got like ~20 wishlists per day). The second section is the game is on home page but in the next weeks (~190 per day), and the last section is when the game started to show in the home page for the current/release week (this one is a bit less consistent but it was like ~500 per day to say something). My guess is that steam does similar visibility to all games released that day that match the player's profile (which other games are being played, etc), in my case sometimes I see Ship Miner and sometimes I see other games, but maybe it learns and shows more the ones that are being more visited over time. Main thing here is, it is personal, it shows games that match my interests, so more popular genres probably get more visibility naturally. 
+
+Here is how it looks in the main calendar page:
 
 <div class="post-image">
   <img src="/assets/shipminer/earlyaccess-release/steam-pc-mainweek.png" width="100%" />
 </div>
 
-Now, about impressions, it clearly fired up on calendar, the total number of impressions is pretty impressive (at least for me and my game), and it is mainly from the home page calendar. I don't know if the conversion is good or not but I assume it is not bad, from 28800 visits, there were 5500 wishlists (not all wishlits came from here though, but I assume a big number did).
+Now, about impressions, it clearly fired up on calendar, the total number of impressions is pretty impressive (at least for me and my game), and it is mainly from the home page calendar. I don't know if the impression to visit conversion of 1.7% is good or not but I assume it is not bad and from ~28800 visits there were ~5500 wishlists (not all came from the calendar though, but I assume an important number did).
 
 <div class="post-image">
   <img src="/assets/shipminer/earlyaccess-release/steam-pc-impressions.png" width="100%" />
