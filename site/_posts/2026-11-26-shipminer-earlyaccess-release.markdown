@@ -14,7 +14,7 @@ image:
   width: 100
 ---
 
-Ship Miner releases in Early Access on Steam today (yaaaay!!!) and want to share some kind of plan/roadmap and some numbers :)
+Ship Miner [releases in Early Access on Steam today](https://store.steampowered.com/app/3113690/Ship_Miner) (yaaaay!!!) and want to share some kind of plan/roadmap and some numbers :)
 
 <!-- div class="post-image">
   <img src="/assets/shipminer/earlyaccess-release/shipminer-gameplay-earlyaccess02.gif" width="100%" />
