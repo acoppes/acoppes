@@ -89,7 +89,13 @@ Based on the general feedback, and from my own analysis when playing the game, t
 
 My next step is to work on small issues and/or bug fixes while I analyze the feedback and reviews of the Early Access (even though I believe it might be similar to the playtest and demo ones) and while I plan exactly what is my next middle/big step. One thing to consider is, expect changes, if you are joining the early access journey, I plan to change the game when necessary, and I believe that is also "content" for the early access players, to play the game while these changes are being baked.
 
-As soon as I start defining a more specific plan I will keep communicating to the players. 
+As soon as I start defining a more specific plan I will keep communicating to the players.
+
+### Note for Steam Deck Players
+
+If you happen to play the game on Steam Deck and in general runs good enough you can join [the steam discussions](https://steamcommunity.com/app/3113690/discussions/0/592942834747858215/) to share your experience. I would love to get verified in Steam Deck, it is my main device for gaming since some time ago and for Ship Miner in particular. 
+
+Thanks! 
 
 ### What about the playtest version?
 
