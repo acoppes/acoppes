@@ -82,6 +82,10 @@ The plan for ships is to search for different gameplay styles, this might overla
   - Other Visual Effects 
     * Some ingame, I want to have some kind of energy/hdr/something to show brighter zones with big energy (like where you are mining) 
     * Other more optional like CRT effect, Scanlines, etc.
+  - Achievements
+
+* Local coop
+  - Select from unlocked ships
 
 ### What after the release?
 
