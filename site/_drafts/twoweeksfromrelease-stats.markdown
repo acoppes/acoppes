@@ -16,9 +16,9 @@ image:
 
 Ship Miner was released in Early Access two weeks ago, here is my analysis on how it did and the next steps.
 
-Game released on November 26th with around 16k wishlists (the last 6k from the Steam Personal Calendar btw). It sold a total of ~750 copies the first 24hs, by first week it was at ~1600 copies and by second week it was at ~2000 copies :pray:. 
+The game launched on November 26th with around 16k wishlists (the last 6k from the Steam Personal Calendar btw). It sold a total of ~750 copies the first 24hs, by first week it was at ~1600 copies and by second week it was at ~2000 copies :muscle:. 
 
-If I compare the units sold against wishlists, then you could say it had a good conversion rate, like ~6% on first day and ~12% on second week. But there were sales that came from outside steam (twitter/x, etc) and others from inside steam like the personal calendar or other steam pages, that were not a wishlist, so the conversion rate was lower than that.
+If I compare the units sold against wishlists, then you could say it had a good conversion rate, like ~6% on first day and then ~12% on second week. But there were sales that came from outside steam (twitter/x, etc) and others from inside steam like the personal calendar or other steam pages, that were not a wishlist, so the conversion rate was lower than that.
 
 These are the units sold and revenue numbers:
 
@@ -32,7 +32,7 @@ The median play time started at ~45m and now it is sitting around 1h. When check
   <img src="/assets/shipminer/twoweeks/playtimestats-uform.png" width="100%" />
 </div>
 
-Now that it median moved up a bit and the graph changed to show hours instead of minutes played, and now it is a more sad graph where 50% of the players are in the 1hr bucket and 50% distributed all around (btw, I hate that "below average" label, like hey your game is really bad compared to others :worried:)
+Now that it median moved up a bit and the graph changed to show hours instead of minutes played, and now it is a more sad graph where 50% of the players are in the 1hr bucket and 50% distributed all around which can't be easily seen. By the way, I hate that "below average" label, like hey your game is really bad compared to others :eyes:.
 
 <div class="post-image">
   <img src="/assets/shipminer/twoweeks/playtimestats.png" width="100%" />
@@ -44,13 +44,13 @@ New wishlists continues to grow while there are a lot of deletes too _(Note: The
   <img src="/assets/shipminer/twoweeks/wishlists-after-launch.png" width="100%" />
 </div>
 
-You can see here that the total conversion ended up being ~7.5% by today if I compare against wishlists on launch but steam says the conversion is around 6.2% right now (which means I am calculating it wrong). I hope new wishlists per day doesn't go to 0 the day after personal calendar ends.
+You can see here that the total conversion ended up being ~7.5% by today if I compare against wishlists on launch but steam says the conversion is around 6.2% right now (and I believe Steam here). I hope new wishlists per day doesn't go to 0 the day after personal calendar ends.
 
 ## Some thoughts about the release
 
-The number of units sold wasn't bad but were a bit below my expectations. I obviously wanted it to be surprised with the numbers so I could work full time on my game :grin: but that didn't happen.
+The number of units sold wasn't bad but was a bit below my expectations. I obviously wanted it to wake up with a good surprise so I could work full time on my game :grin: but that didn't happen.
 
-Median play time is growing with the current game even though I didn't add more content yet, which makes me think that it could naturally improve by adding more content. I still have players not playing more than 1hr but I don't have much information of what it is happening. It could be they didn't love the game but don't hate it and want to support it, or maybe liked it but want to wait a bit more to play when there is more content, or maybe the main controls are completely broken and they can't play. There are different communications channels (and even the steam reviews) but didn't receive any clear signal of "this is why 50% of the players don't play more than 1hr". I am open to other options here, join the [discord server](https://discord.gg/h8pBSNkzXd) to discuss.
+Median play time is growing with the current game even though I didn't add more content yet, which makes me think that it could naturally improve by adding more content. I still have players not playing more than 1hr but I don't have much information of what it is happening. It could be they didn't love the game but don't hate it and want to support it, or maybe loved it but want to wait a bit more to play when there is more content, or maybe the main controls are completely broken and they can't play. There are different communications channels (and even the steam reviews) but didn't receive any clear signal of "this is why 50% of the players don't play more than 1hr". I am open to other options here, join the [discord server](https://discord.gg/h8pBSNkzXd) to discuss.
 
 Wishlists conversion was low but it is the normal trend. Wishlists are losing their value as first day conversion since, even though the potential players get the email on launch, they also get 200 other emails of offers of other games on sale (and each time more and more games). Also, people might be using wishlists more as a "I like this game" than a I want to buy it. Wishlists are still important since potential players get multiple emails during sales or even during the full release in my case. 
 
