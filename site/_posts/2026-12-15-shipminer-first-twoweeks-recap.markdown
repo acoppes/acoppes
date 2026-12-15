@@ -49,6 +49,12 @@ New wishlists continues to grow while there are a lot of deletes too _(Note: The
 
 You can see here that the total conversion ended up being ~7.5% by today if I compare against wishlists on launch but steam says the conversion is around 6.2% right now (and I believe Steam here). I hope new wishlists per day doesn't go to 0 the day after personal calendar ends.
 
+Finally, the reviews are Very Positive with almost 60 reviews, thank you!!
+
+<div class="post-image">
+  <img src="/assets/shipminer/twoweeks/reviews-small.png" />
+</div>
+
 ## Some thoughts about the release
 
 The number of units sold wasn't bad but was a bit below my expectations. I obviously wanted it to wake up with a good surprise so I could work full time on my game :grin: but that didn't happen.
