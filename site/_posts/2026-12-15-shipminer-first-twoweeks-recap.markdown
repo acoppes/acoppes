@@ -1,13 +1,16 @@
 ---
 layout: post
 title:  "First two weeks of Ship Miner in Early Access"
-date:   2026-11-26 00:08:00 -0300
+date:   2026-12-15 00:08:00 -0300
 excerpt: Ship Miner was released in Early Access two weeks ago, here is an analysis on how it did, and also next steps.
 author: Ariel Coppes
 tags:
-  - update
+  - recap
   - shipminer
-  - roadmap
+  - numbers
+  - analysis
+  - steam
+  - postmortem
 image:
   path: /images/shipminer-preview.png
   height: 100 
