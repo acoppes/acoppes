@@ -14,11 +14,27 @@ I believe in [Agile](http://agilemanifesto.org/) and [XP](http://www.extremeprog
 * Test driven development
 * Pair programming (in game dev, I prefer the name Pair working in something, could be a programmer or an artist or whatever)
 
+Currently solo developing [Ship Miner](https://store.steampowered.com/app/3113690/Ship_Miner/), a retro looking action game about mining asteroids, available on Steam in Early Access right now.
+
+<a href="https://store.steampowered.com/app/3113690/Ship_Miner/" target="_blank">
+ <img src="site/assets/moonminer/steam_collect_02.gif" />
+</a>
+
 I love game jams, I have games at [itch.io](https://arielsan.itch.io/) and at [gemserk](https://blog.gemserk.com/games/) website.
 
 Here are some examples:
 
 <div align="center">
+<a href="https://arielsan.itch.io/gbjam14"> 
+    <img src="site/images/jams_gbjam14_eriqtopson.gif" width="320" />
+</a>
+<a href="https://arielsan.itch.io/gbjam13"> 
+    <img src="site//images/jams_gbjam13_fasterthanluck.gif" width="320" />
+</a>
+<a href="https://arielsan.itch.io/gbjam12"> 
+    <img src="site/images/jams_gbjam12_dancedance.gif" width="320" />
+</a>
+
 <a href="https://arielsan.itch.io/orbital-wars"> 
     <img src="site/images/jams_screenshot_02.gif" width="320" />
 </a>
@@ -33,6 +49,12 @@ Here are some examples:
 </a>
 
 </div>
+
+I worked for almost 3 years as consultant at [Not Knowing Corp](https://www.notknowing.com/) for [Cleared Hot](https://store.steampowered.com/app/1710820/Cleared_Hot/), a nostalgic helicopter shooter with satisfying physics and light tactical elements.
+
+<a href="https://store.steampowered.com/app/1710820/Cleared_Hot/" target="_blank">
+ <img src="site//images/screenshots_clearedhot.gif" />
+</a>
 
 I worked at [Ironhide Game Studio](https://www.ironhidegames.com/) as Lead Game Engineer on [Iron Marines Invasion](https://www.ironhidegames.com/Games/ironmarinesinvasion), [Iron Marines](https://www.ironhidegames.com/Games/iron-marines), and as Programmer in some of the [Kingdom Rush](https://www.ironhidegames.com/Games/kingdom-rush-frontiers) game series too. 
 
